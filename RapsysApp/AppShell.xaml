@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="RapsysApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:RapsysApp.Pages"
+    Shell.FlyoutBehavior="Disabled"
+    Shell.TitleColor="#D9300D"
+    Shell.ForegroundColor="#D9300D"
+    Shell.BackgroundColor="White"
+    Title="RapsysApp">
+
+   <ShellContent 
+       Title="LogIn" 
+       ContentTemplate="{DataTemplate local:LogInPage}"
+       Route="LogInPage"/>
+
+
+  <TabBar Shell.TabBarBackgroundColor="White" Shell.TabBarTitleColor="#D9300D" 
+          Shell.TabBarUnselectedColor="Black"   Shell.TabBarForegroundColor="#D9300D" >
+       
+    <ShellContent 
+        Title="Home" 
+        ContentTemplate="{DataTemplate local:HomePage}"
+        Route="HomePage" 
+        Icon="home.png"/>
+
+    <ShellContent
+        Title="Matches"
+        ContentTemplate="{DataTemplate local:MatchesPage}"
+        Route="MatchesPage" 
+        Icon="employees.png" />
+
+    <ShellContent
+       Title="Shortlists"
+       ContentTemplate="{DataTemplate local:ShortlistPage}"
+       Route="ShortlistPage"
+       Icon="bookmark.png"/>
+
+    <ShellContent
+       Title="MemberShip"
+       ContentTemplate="{DataTemplate local:MemberShipPage}"
+       Route="MemberShipPage" 
+       Icon="crown.png"/>
+
+    <ShellContent
+       Title="Profile"
+       ContentTemplate="{DataTemplate local:ProfilePage}"
+       Route="ProfilePage" 
+       Icon="user.png"/>
+
+  </TabBar>
+</Shell>

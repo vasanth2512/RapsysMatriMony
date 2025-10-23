@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RapsysApp.Pages.ProfilePage"
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False"
+             Title="Profile">
+
+   <ScrollView>
+      <VerticalStackLayout Margin="0,0,0,30">
+
+        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="15"  Margin="30,30,0,0">
+           
+            <Grid>
+                <Border HeightRequest="90" Stroke="#D9300D" StrokeThickness="0.7"  WidthRequest="90" StrokeShape="RoundRectangle 50">
+                    <Image Source="golduser.png" Aspect="AspectFit"/>
+                </Border>
+                <Border HeightRequest="25"  StrokeThickness="0.5" WidthRequest="25" ZIndex="2" BackgroundColor="#D9300D" VerticalOptions="End" HorizontalOptions="End" StrokeShape="RoundRectangle 50">
+                    <Image  Source="https://cdn-icons-png.flaticon.com/128/13952/13952134.png" HeightRequest="19"/>
+                </Border>
+            </Grid>
+
+            <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" Spacing="5">
+                <Label Text="Vasanth" TextColor="Black" FontAttributes="Bold" FontSize="18" />
+                <Label Text="ID 14658968" TextColor="{StaticResource Gray400}" FontAttributes="Bold"/>
+                <Label Text="Edit Profile" TextColor="#D9300D" FontAttributes="Bold" FontSize="16" />
+            </VerticalStackLayout>
+        </Grid>
+
+        <HorizontalStackLayout Spacing="10" Margin="30,10,0,15">
+
+            <Label Text="Download and Share your Biodata" VerticalOptions="Center" TextColor="Black"/>
+            <Label Text="Download Now >" FontAttributes="Bold" FontSize="16" TextColor="#100466"/>
+        </HorizontalStackLayout>
+
+        <BoxView HeightRequest="1" Margin="20,0,20,0"/>
+
+        <VerticalStackLayout Margin="20,10,20,16" Spacing="10">
+            <HorizontalStackLayout Spacing="10">
+                <Image Source="crown.png" HeightRequest="22"/>
+                <Label Text="My Membership" VerticalOptions="Center" FontAttributes="Bold" TextColor="Black"/>
+            </HorizontalStackLayout>
+            <Grid>
+                <Border StrokeThickness="0" StrokeShape="RoundRectangle 10"   BackgroundColor="#F7F6DC">
+                    <VerticalStackLayout Margin="20,10,20,20" Spacing="10">
+                        <Label Text="Pay ₹900 now to call/WhatsApp matches and view unlimted Profiles" 
+                               TextColor="Black"/>
+                        <Button Text="Upgrade Now"  TextColor="White" FontAttributes="Bold"
+                                HorizontalOptions="Start" HeightRequest="30" BackgroundColor="#D9300D"/>
+                    </VerticalStackLayout>
+                </Border>
+                <Image Source="https://cdn-icons-png.flaticon.com/128/9471/9471699.png"
+                       HorizontalOptions="End" Margin="0,29,27,0" HeightRequest="70"/>
+            </Grid>
+        </VerticalStackLayout>
+
+        <BoxView HeightRequest="1" Margin="20,0,20,0"/>
+
+        <VerticalStackLayout Margin="20,10,20,0">
+           
+            <Grid ColumnDefinitions="Auto,*" Margin="0,0,0,15" ColumnSpacing="18">
+                <Image Source="filter.png" HeightRequest="23"/>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="Filters" TextColor="Black" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="View matches based on your choices" FontAttributes="Bold" TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <BoxView HeightRequest="1" />
+
+            <Grid ColumnDefinitions="Auto,*" Margin="0,10,0,15" ColumnSpacing="18">
+                <Image Source="https://cdn-icons-png.flaticon.com/128/6380/6380130.png" HeightRequest="25"/>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="Search Profile By ID" TextColor="Black" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="Find the profile by the matrimony ID" FontAttributes="Bold" TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <BoxView HeightRequest="1" />
+
+            <Grid ColumnDefinitions="Auto,*" Margin="0,10,0,15" ColumnSpacing="18">
+                <Image Source="customersupport.png" HeightRequest="30"/>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="Need Help ?" TextColor="Black" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="Watch self-help videos,Contact support team" FontAttributes="Bold" TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <BoxView HeightRequest="1" />
+
+            <Grid ColumnDefinitions="Auto,*" Margin="0,10,0,15" ColumnSpacing="18">
+                <Image Source="insurance.png" HeightRequest="30"/>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="Privacy Policy" TextColor="Black" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="Privacy Policy" FontAttributes="Bold" TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <BoxView HeightRequest="1" />
+
+            <Grid ColumnDefinitions="Auto,*" Margin="0,10,0,15" ColumnSpacing="18">
+                <Image Source="info.png" HeightRequest="30"/>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="About Us" TextColor="Black" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="About Us" FontAttributes="Bold" TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <BoxView HeightRequest="1" />
+
+
+            <Grid ColumnDefinitions="Auto,*" Margin="0,10,0,15" ColumnSpacing="18">
+                <Image Source="settings.png" HeightRequest="30"/>
+                <VerticalStackLayout Grid.Column="1">
+                    <Label Text="Account and App Settings" TextColor="Black" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="Language,Delete" FontAttributes="Bold" TextColor="{StaticResource Gray400}"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <BoxView HeightRequest="1" />
+
+
+        </VerticalStackLayout>
+
+        <Button Text="LogOut" BackgroundColor="#D9300D" FontAttributes="Bold" TextColor="White"
+                 Padding="30,0" HorizontalOptions="Center" Margin="0,30,0,0"/>
+    </VerticalStackLayout>
+   </ScrollView>
+
+</ContentPage>

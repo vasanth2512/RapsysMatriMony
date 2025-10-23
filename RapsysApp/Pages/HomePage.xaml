@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RapsysApp.Pages.HomePage"
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False"
+             xmlns:models="clr-namespace:RapsysApp.Pages"
+             Title="Home">
+
+    <ScrollView>
+        <VerticalStackLayout>
+           
+            <VerticalStackLayout Background="WhiteSmoke" >
+
+                <Grid ColumnDefinitions="Auto,*,Auto,Auto" ColumnSpacing="15" Margin="20,10,0,10">
+
+                    <Border Grid.Column="0" BackgroundColor="White" StrokeThickness="0.5" StrokeShape="RoundRectangle 50" HeightRequest="60" WidthRequest="60">
+                        <Image Source="golduser.png" Aspect="AspectFit" />
+                    </Border>
+
+                    <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" >
+                        <Label Text="Welcome" TextColor="Black" FontAttributes="Bold" FontSize="18" />
+                        <Label Text="Vasanth" Margin="5,0,0,0" TextColor="Black"  FontSize="16" />
+                    </VerticalStackLayout>
+
+                    <Border Grid.Column="2" StrokeThickness="0.9" StrokeShape="RoundRectangle 10" HeightRequest="40" WidthRequest="40">
+                        <Image Source="bell.png" HeightRequest="22" Aspect="AspectFit" />
+                    </Border>
+
+                    <Border Grid.Column="3" StrokeThickness="0.9" Margin="0,0,18,0" StrokeShape="RoundRectangle 10" HeightRequest="40" WidthRequest="40">
+                        <Image Source="chat.png" HeightRequest="23" Aspect="AspectFit" />
+                    </Border>
+
+                </Grid>
+            </VerticalStackLayout>
+
+            <Grid HeightRequest="210">
+
+                <CarouselView x:Name="imagesdata" IndicatorView="imgindicator" >
+                <CarouselView.ItemTemplate>
+                    <DataTemplate x:DataType="x:String">
+                            <Border StrokeShape="RoundRectangle 0,0,30,30" StrokeThickness="0" HeightRequest="210">
+                                <Image  Source="{Binding .}" Aspect="AspectFill" />
+                            </Border>
+                    </DataTemplate>
+                </CarouselView.ItemTemplate>
+            </CarouselView>
+          
+            <IndicatorView SelectedIndicatorColor="Black" VerticalOptions="End" HorizontalOptions="Center"
+                           Margin="0,0,0,15"  x:Name="imgindicator" IndicatorColor="White" />
+
+            </Grid>
+
+            <VerticalStackLayout  Margin="20,20,20,20" Spacing="10">
+               
+                <Grid ColumnDefinitions="150,*">
+                    <Label Text="I'm Looking for" VerticalOptions="Center"  TextColor="Black" FontAttributes="Bold" FontSize="16"/>
+                  
+                    <Border Grid.Column="1" StrokeShape="RoundRectangle 5" >
+                      <Grid ColumnDefinitions="*,Auto">
+                        <Picker TextColor="Black" SelectedIndex="0" Margin="10,0,10,0">
+                            <Picker.Items>
+                                <x:String>I'm Looking for</x:String>
+                                <x:String>Bride</x:String>
+                                <x:String>Groom</x:String>
+                            </Picker.Items>
+                        </Picker>
+                            <Image  Grid.Column="1" HeightRequest="22" Margin="0,0,10,0"
+                                    Source="https://cdn-icons-png.flaticon.com/128/13172/13172311.png"/>
+                        </Grid>
+                    </Border>
+                </Grid>
+
+                <Grid ColumnDefinitions="150,*">
+                    <Label Text="Age From" VerticalOptions="Center"  TextColor="Black" FontAttributes="Bold" FontSize="16"/>
+
+                    <Border Grid.Column="1" StrokeShape="RoundRectangle 5" >
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Picker TextColor="Black" SelectedIndex="0" Margin="10,0,10,0">
+                                <Picker.Items>
+                                    <x:String>18</x:String>
+                                    <x:String>19</x:String>
+                                    <x:String>20</x:String>
+                                    <x:String>21</x:String>
+                                    <x:String>22</x:String>
+                                    <x:String>23</x:String>
+                                    <x:String>24</x:String>
+                                    <x:String>25</x:String>
+                                    <x:String>26</x:String>
+                                </Picker.Items>
+                            </Picker>
+                            <Image  Grid.Column="1" HeightRequest="22" Margin="0,0,10,0"
+                                Source="https://cdn-icons-png.flaticon.com/128/13172/13172311.png"/>
+                        </Grid>
+                    </Border>
+                </Grid>
+
+                <Grid ColumnDefinitions="150,*">
+                    <Label Text="Age To" VerticalOptions="Center"  TextColor="Black" FontAttributes="Bold" FontSize="16"/>
+
+                    <Border Grid.Column="1" StrokeShape="RoundRectangle 5" >
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Picker TextColor="Black" SelectedIndex="5"  Margin="10,0,10,0">
+                                <Picker.Items>
+                                    <x:String>18</x:String>
+                                    <x:String>19</x:String>
+                                    <x:String>20</x:String>
+                                    <x:String>21</x:String>
+                                    <x:String>22</x:String>
+                                    <x:String>23</x:String>
+                                    <x:String>24</x:String>
+                                    <x:String>25</x:String>
+                                    <x:String>26</x:String>
+                                </Picker.Items>
+                            </Picker>
+                            <Image  Grid.Column="1" HeightRequest="22" Margin="0,0,10,0"
+                                    Source="https://cdn-icons-png.flaticon.com/128/13172/13172311.png"/>
+                        </Grid>
+                    </Border>
+                </Grid>
+
+                <Grid ColumnDefinitions="150,*">
+                    <Label Text="Religion" VerticalOptions="Center"  TextColor="Black" FontAttributes="Bold" FontSize="16"/>
+
+                    <Border Grid.Column="1" StrokeShape="RoundRectangle 5" >
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Picker TextColor="Black" SelectedIndex="0"  Margin="10,0,10,0">
+                                <Picker.Items>
+                                    <x:String>All Religion</x:String>
+                                    <x:String>Hindu</x:String>
+                                    <x:String>Muslim</x:String>
+                                    <x:String>Christian</x:String>
+                                    <x:String>Jain</x:String>
+                                </Picker.Items>
+                            </Picker>
+                            <Image  Grid.Column="1" HeightRequest="22" Margin="0,0,10,0"
+                                      Source="https://cdn-icons-png.flaticon.com/128/13172/13172311.png"/>
+                        </Grid>
+                    </Border>
+                </Grid>
+
+                <Button Text="Let's Begin" BackgroundColor="#07B028" FontSize="16" Margin="0,10,0,0"
+                        WidthRequest="150" TextColor="White" FontAttributes="Bold" />
+
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="2"/>
+
+            <VerticalStackLayout Margin="0,20,0,20">
+                <Label Text="Our Success Stories" TextColor="Black" FontAttributes="Bold" FontSize="19" HorizontalOptions="Center"/>
+
+           
+                  <CollectionView x:Name="successdata" Margin="0,10,10,0"  ItemsLayout="HorizontalList" >
+             
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate x:DataType="models:Success" >
+                            <Border StrokeShape="RoundRectangle 5"  Stroke="Goldenrod" Margin="10,10,3,0" HeightRequest="180" WidthRequest="200" StrokeThickness="1">
+                                <VerticalStackLayout >
+                                    <Image Source="{Binding SuccessImage}" Aspect="AspectFill" HeightRequest="120" WidthRequest="200" />
+
+                                    <Border BackgroundColor="Goldenrod" StrokeShape="RoundRectangle 2" Margin="0,3,0,0" StrokeThickness="0" WidthRequest="100" >
+                                        <Label Text="{Binding Date}"  HorizontalOptions="Center" TextColor="White" FontAttributes="Bold"/>
+                                    </Border>
+
+                                    <Label Text="{Binding SuccessName}" FontAttributes="Bold"  Margin="0,5,0,0"
+                                           TextColor="Black" HorizontalOptions="Center"/>
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+                <Button BackgroundColor="Transparent" Text="Our All Success" Grid.Column="1" Margin="0,13,0,0" FontAttributes="Bold" WidthRequest="300"
+                       TextColor="#D9300D" BorderWidth="1.5" FontSize="14"  Clicked="Button_Clicked"
+                        CornerRadius="20"   Padding="35,0" BorderColor="#D9300D"/>
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="2"/>
+
+            <VerticalStackLayout Margin="0,20,0,40" BackgroundColor="{StaticResource Gray100}">
+               <Label Text="Profile you Shortlisted" Margin="20,10,0,10" TextColor="Black" FontAttributes="Bold" FontSize="18"/>
+                <CollectionView x:Name="shortlistdata" Margin="0,0,15,0" ItemsLayout="HorizontalList">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate x:DataType="models:Success" >
+                            <Border StrokeThickness="0" WidthRequest="270"  Margin="15,0,0,15" StrokeShape="RoundRectangle 10">
+                                <Grid>
+                                    <Image  Source="{Binding SuccessImage}"/>
+                                    <VerticalStackLayout VerticalOptions="End"  Margin="20,0,0,15">
+                                        <Label Text="{Binding SuccessName}" TextColor="White"  FontAttributes="Bold"  FontSize="16"/>
+                                        <Label Text="{Binding Date}" TextColor="White" FontAttributes="Bold" FontSize="16"/>
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+                <Button BackgroundColor="Transparent" Text="All Profiles" Grid.Column="1" Margin="0,13,0,20" FontAttributes="Bold" WidthRequest="300"
+                  TextColor="#D9300D" BorderWidth="1.5" Clicked="AppProfile_Clicked" FontSize="14" CornerRadius="20"   Padding="35,0" BorderColor="#D9300D"/>
+            </VerticalStackLayout>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

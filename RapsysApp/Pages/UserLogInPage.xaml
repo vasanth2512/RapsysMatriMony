@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RapsysApp.Pages.UserLogInPage"
+             BackgroundColor="White"
+             Shell.NavBarHasShadow="True"
+             Title="Log In">
+   
+    <VerticalStackLayout>
+
+        <VerticalStackLayout Spacing="15" Margin="0,50,0,0">
+
+            <Border StrokeShape="RoundRectangle 60" Stroke="#D9300D" WidthRequest="120" HeightRequest="120" HorizontalOptions="Center">
+                <Image  HeightRequest="75" Source="login.png"/>
+            </Border>
+            <Label TextColor="Black" FontAttributes="Bold" HorizontalOptions="Center" HorizontalTextAlignment="Center"
+                    Text="Enter your User Name and PassWord &#10; to LogIn Your Account"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout>
+
+            <Border StrokeShape="RoundRectangle 15" Margin="30,40,30,0">
+                <Grid ColumnDefinitions="Auto,*" >
+                    <Border StrokeShape="RoundRectangle 15" StrokeThickness="0" Margin="15,3,0,3" >
+                        <Image HeightRequest="40" WidthRequest="40" Source="account.png" />
+                    </Border>
+                    <Entry Keyboard="Text" Placeholder="User Name" FontAttributes="Bold" Grid.Column="1" TextColor="Black" Margin="10,0,10,0"/>
+                </Grid>
+            </Border>
+           
+            <Border StrokeShape="RoundRectangle 15" Margin="30,10,30,0">
+                <Grid ColumnDefinitions="Auto,*,Auto" >
+                    <Border StrokeShape="RoundRectangle 15" StrokeThickness="0" Margin="15,3,0,3" >
+                        <Image HeightRequest="40" WidthRequest="40" Source="pw.png" />
+                    </Border>
+                  
+                    <Entry Keyboard="Text" x:Name="password" Placeholder="Password" FontAttributes="Bold" Grid.Column="1" TextColor="Black" Margin="10,0,10,0"/>
+                   
+                    <Border StrokeShape="RoundRectangle 15" Grid.Column="2" StrokeThickness="0" Margin="0,3,15,3" >
+                        <Image x:Name="eyeimage" HeightRequest="30" WidthRequest="40"  />
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="EyeIcon_Tapped"/>
+                        </Border.GestureRecognizers>
+                    </Border>
+                </Grid>
+            </Border>
+         </VerticalStackLayout>
+
+        <VerticalStackLayout Margin="0,50,0,0" Spacing="20">
+            
+            <Button Text="Log In" TextColor="White" WidthRequest="350"  FontSize="16" CornerRadius="20"
+                FontAttributes="Bold"  Clicked="LoginBtn_Clicked" BackgroundColor="#D9300D" Padding="30,0"/>
+
+            <Label Text="Forgot Password ?" TextColor="#D9300D" FontAttributes="Bold" HorizontalOptions="Center">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer/>
+                </Label.GestureRecognizers>
+            </Label>
+        </VerticalStackLayout>
+        
+    </VerticalStackLayout>
+
+</ContentPage>

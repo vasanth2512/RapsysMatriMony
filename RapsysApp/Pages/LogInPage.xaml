@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RapsysApp.Pages.LogInPage"
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False"
+             Title="Log In">
+    
+    <VerticalStackLayout>
+        <Border HeightRequest="350" StrokeThickness="0" StrokeShape="RoundRectangle 0,90,90,0">
+            <Image Aspect="AspectFill" Source="marriage.jpg"/>
+            
+        </Border>
+
+        <Border HorizontalOptions="Center"  StrokeThickness="0" HeightRequest="120" WidthRequest="120" Margin="0,20,0,0"  VerticalOptions="Center">
+            <Image Source="kanilogo.png"  />
+        </Border>        
+        <VerticalStackLayout HorizontalOptions="Center" Margin="0,30,0,0" Spacing="15">
+            <Label Text="KaniMatrimony.com" TextColor="Black" FontSize="19" HorizontalOptions="Center" FontAttributes="Bold"/>
+            <Label Text="Find Your Perfect Match Here" TextColor="Black" FontSize="17"/>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Margin="0,50,0,0" Spacing="15">
+            <Label Text="New User ?" TextColor="Black" FontSize="19" HorizontalOptions="Center" FontAttributes="Bold"/>
+            <Button Text="Create Profile" TextColor="White" WidthRequest="350" FontSize="16" CornerRadius="20"
+                    FontAttributes="Bold" Clicked="CreateUser_Clicked" BackgroundColor="#D9300D" Padding="30,0"/>
+        </VerticalStackLayout>
+
+        <Grid ColumnDefinitions="*,Auto,*" ColumnSpacing="15" Margin="50,15,50,0">
+            <BoxView HeightRequest="1" VerticalOptions="Center"/>
+            <Label TextColor="Black" Grid.Column="1" FontAttributes="Bold" Text="Or" />
+            <BoxView HeightRequest="1" Grid.Column="2" VerticalOptions="Center"/>
+        </Grid>
+
+        <Grid ColumnDefinitions="Auto,Auto" HorizontalOptions="Center" ColumnSpacing="20" Margin="0,20,0,0">
+            <Label TextColor="Black" Grid.Column="0" FontAttributes="Bold" 
+                   FontSize="15" VerticalOptions="Center" Text="Already Registered ?" />
+            <Button BackgroundColor="Transparent" Text="LogIn" Grid.Column="1" FontAttributes="Bold" Clicked="LogIn_Clicked"
+                    TextColor="#D9300D" BorderWidth="1.5" FontSize="15"  CornerRadius="20" Padding="35,0" BorderColor="#D9300D"/>
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
